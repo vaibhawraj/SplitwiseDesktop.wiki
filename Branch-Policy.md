@@ -18,3 +18,5 @@ Here are few suggested branch:
 * Splitwise_api_1 -> harsh
 * Splitwise_api_2 -> abhimanyu
 * splitwise_core_feature -> yash
+
+Once you are done with your work, you create a pull request for develop branch. After merger, you may delete your branch and start a separate one.
