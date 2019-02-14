@@ -26,7 +26,7 @@ Step 6. Add remote repository reference
 
 	$ git remote add origin https://github.com/vaibhawraj/SplitwiseDesktop.git
 
-Step 7. Fetch latest code from master
+Step 7. Fetch latest code from "develop" branch
 
 	$ git pull origin master
 
